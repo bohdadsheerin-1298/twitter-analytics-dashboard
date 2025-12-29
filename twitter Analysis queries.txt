@@ -1,0 +1,42 @@
+#Total Tweets
+select count(*) as total_tweets from tweets
+
+#Total Likes and Retweets
+select 
+sum(favoriteCount) as total_likes,
+sum(retweetCount) as total_retweets
+from tweets
+
+#Engagement Column
+select
+favoriteCount + retweetCount as engagement
+from tweets
+
+#Tweets by Date
+select date(created) as tweet_date,
+count(*) as tweet_count from tweets
+group by date(created)
+order by tweet_count
+
+#Retweet vs Original
+select isretweet,
+count(*) as tweet_count
+from tweets
+group by isRetweet
+
+#Best Posting Hour
+select hour(created) as hour,
+count(*) as tweet_count
+from tweets
+group by hour(created)
+order by tweet_count
+
+#Top 10 tweets by Engagement
+select 
+text,
+favoriteCount,
+retweetCount,
+(favoriteCount + retweetCount) as engagement
+from tweets
+order by engagement desc
+limit 10
