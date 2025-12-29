@@ -50,7 +50,7 @@ Interactive Power BI dashboard showing tweet trends, engagement metrics, retweet
 
 ![overview](overview_dashboard.png)
 ![engagement](engagement_analysis.png)
-![time & user_analysis](time & user_analysis)
+![time & user_analysis](time_and_user_analysis.png)
 
 
 📁 Project Structure
