@@ -50,7 +50,15 @@ Interactive Power BI dashboard showing tweet trends, engagement metrics, retweet
 
 ![overview](overview_dashboard.png)
 ![engagement](engagement_analysis.png)
-![time & user_analysis](time_and_user_analysis.png)
+![time & user_analysis](time_&_user_analysis.png)
+
+
+### Note
+>> Some tweets contain encoded emoji characters from source data.
+>> Dataset covers limited time period
+
+This dashboard is currently being improved as part of my learning process.
+Future updates will include layout and design refinements.
 
 
 📁 Project Structure
